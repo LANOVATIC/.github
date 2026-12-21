@@ -13,7 +13,7 @@ Software studio: custom software, AI, Odoo/API integration, mobile apps and e-co
 | [Sofra](https://sofra.lanovatic.com) | Home-cooked meals to pick up nearby |
 | [Civic Platform](https://civic.lanovatic.com) | City projects, public services and local memory |
 | [Sillage](https://sillage.slashagency.fr) | Digitised burial records, historic plots and family archives |
-| [Rafiq Omra](https://www.rafiqomra.com) | Compare Omra offers from Algerian agencies |
+| [Rafiq Omra](https://www.rafiqomra.com) | Omra offer comparison for Algeria (demo version) |
 | [Veyra](https://veyra.lanovatic.com) | Chauffeur-driven business transport in Chlef, Algeria |
 | [Lana Land](https://lanaland.lanovatic.com) | Ad-free learning games for children aged 3 to 11 |
 | [Medora](https://medora.lanovatic.com) | Patient and doctor app (coming soon) |
