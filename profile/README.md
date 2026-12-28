@@ -6,7 +6,7 @@ Software studio: custom software, AI, Odoo/API integration, mobile apps and e-co
 
 | Product | What it does |
 |---|---|
-| [Flowra](https://flowra.lanovatic.com) | AI inventory management for distributors: stockout risk, dead stock, reorders. [Odoo connector](https://github.com/LANOVATIC/flowra-odoo-plugin) |
+| [Flowra](https://www.oneflowra.com) | AI inventory management for distributors: stockout risk, dead stock, reorders. [Odoo connector](https://github.com/LANOVATIC/flowra-odoo-plugin) |
 | [Sweaka](https://www.sweaka.com) | Lightweight WMS built for delivery: warehouse and truck stock, rounds, proof of delivery. [Odoo module](https://github.com/LANOVATIC/sweaka-driver-odoo) |
 | [Rafiko](https://rafiko.lanovatic.com) | Point of sale and stock management on a phone, works offline |
 | [OneClick](https://oneclick.lanovatic.com) | No-code website builder with themes, in French, English and Arabic |
